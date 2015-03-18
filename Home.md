@@ -10,3 +10,9 @@ $ bundle exec ruby server.rb # サーバ起動
 ```
 
 ## JavaScript
+
+```
+$ bower i     # bower で管理されているパッケージをインストール
+$ npm i       # npm で管理されているパッケージをインストール
+$ gulp build  # javascript ファイルを公開用にまとめる
+```
