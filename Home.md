@@ -3,7 +3,7 @@
 ## Ruby
 
 ```
-$ bundle install
+$ bundle install             # 依存ライブラリをインストール（Gemfile が変更されたらやる）
 $ bundle exec rake test      # テスト実行
 $ bundle exec rake dummy     # ダミーユーザ追加
 $ bundle exec ruby server.rb # サーバ起動
