@@ -1,3 +1,9 @@
+# ドキュメント
+
+## Ruby
+
+http://www.rubydoc.info/github/SoftwareFoundationGroupAtKyotoU/automata/master
+
 # 環境設定
 
 ## Ruby
