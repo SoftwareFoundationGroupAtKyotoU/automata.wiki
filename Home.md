@@ -18,6 +18,6 @@ $ bundle exec ruby server.rb # サーバ起動
 ## JavaScript
 
 ```
-$ npm i       # npm で管理されているパッケージをインストール
-$ gulp build  # javascript ファイルを公開用にまとめる
+$ npm i         # js の依存パッケージをインストール（package.json が変更されたらやる）
+$ gulp build    # js ファイルをビルド（js ファイルが変更されたらやる）
 ```
