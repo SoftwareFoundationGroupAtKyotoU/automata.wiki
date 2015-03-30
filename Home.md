@@ -9,10 +9,10 @@ http://www.rubydoc.info/github/SoftwareFoundationGroupAtKyotoU/automata/master
 ## Ruby
 
 ```
-$ bundle install             # 依存ライブラリをインストール（Gemfile が変更されたらやる）
-$ bundle exec rake test      # テスト実行
-$ bundle exec rake dummy     # ダミーユーザ追加
-$ bundle exec rackup         # サーバ起動
+$ bundle install               # 依存ライブラリをインストール（Gemfile が変更されたらやる）
+$ bundle exec rake test        # テスト実行
+$ bundle exec rake dummy       # ダミーユーザ追加
+$ bundle exec rackup [-p port] # サーバ起動(ポート番号 port)
 ```
 
 ## JavaScript
