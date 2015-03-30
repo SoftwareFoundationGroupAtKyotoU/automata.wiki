@@ -12,7 +12,7 @@ http://www.rubydoc.info/github/SoftwareFoundationGroupAtKyotoU/automata/master
 $ bundle install             # 依存ライブラリをインストール（Gemfile が変更されたらやる）
 $ bundle exec rake test      # テスト実行
 $ bundle exec rake dummy     # ダミーユーザ追加
-$ bundle exec ruby server.rb # サーバ起動
+$ bundle exec rackup         # サーバ起動
 ```
 
 ## JavaScript
