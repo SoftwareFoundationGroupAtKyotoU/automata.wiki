@@ -12,7 +12,8 @@ http://www.rubydoc.info/github/SoftwareFoundationGroupAtKyotoU/automata/master
 $ bundle install               # 依存ライブラリをインストール（Gemfile が変更されたらやる）
 $ bundle exec rake test        # テスト実行
 $ bundle exec rake dummy       # ダミーユーザ追加
-$ bundle exec rackup [-p port] # サーバ起動(ポート番号 port)
+$ bundle exec rackup --help    # rackup のヘルプ
+$ bundle exec rackup [-p port] [-o host] [-E environment] # サーバ起動(ポート番号 port) (ホスト host) (環境 environment デフォルトで development)
 ```
 
 ## JavaScript
