@@ -123,3 +123,5 @@ check:
 
 ### 動かし方
 提出された`.class`ファイルを選択することで、テキスト等と同様に内部HTMLとして表示されます。
+ただしJavaの例外サイトに追加しなければ動作しません．
+`https://www.java.com/ja/download/help/java_blocked.xml`などを参考にしてください
