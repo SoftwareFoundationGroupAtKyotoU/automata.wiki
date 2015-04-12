@@ -6,6 +6,12 @@ http://www.rubydoc.info/github/SoftwareFoundationGroupAtKyotoU/automata/master
 
 # 環境設定
 
+## apt
+```
+# apt-get install shared-mime-info vim curl zip
+```
+もしもapacheを使ってCGIとして動作させる場合には `mod_rewrite` が必要です。
+
 ## Ruby
 
 ```
