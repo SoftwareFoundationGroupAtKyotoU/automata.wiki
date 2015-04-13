@@ -1,5 +1,3 @@
-# 環境設定
-
 ## apt
 ```
 # apt-get install shared-mime-info vim curl zip
