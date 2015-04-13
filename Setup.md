@@ -1,3 +1,5 @@
+automata は CGI として、あるいは独立したサーバーとして実行させることができます。
+
 ## apt
 ```
 # apt-get install shared-mime-info vim curl zip
